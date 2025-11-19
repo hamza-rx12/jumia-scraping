@@ -1,0 +1,48 @@
+
+JUMIA MOROCCO SEO AUDIT - EXECUTIVE SUMMARY
+============================================================
+Report Date: 2025-11-19 19:18:12
+
+OVERVIEW
+--------
+Total Pages Analyzed: 100
+Pages with SEO Errors: 100 (100.0%)
+Pages Passed: 0 (0.0%)
+Average SEO Score: 65.5/100
+
+Total Errors Identified: 207
+Total Warnings: 124
+
+TOP ISSUES IDENTIFIED
+---------------------
+1. Alt: 98 pages (98.0%)
+2. Title: 89 pages (89.0%)
+3. Content: 15 pages (15.0%)
+
+KEY FINDINGS
+------------
+- Average title length: 106 characters
+- Average meta description length: 279 characters
+- Average content word count: 277 words
+- Pages missing proper H1 structure: 5
+- Pages with insufficient H2 tags: 0
+- Pages with image ALT issues: 98
+
+PRIORITY ACTIONS
+---------------
+1. Fix meta description issues on 0 pages (high priority)
+2. Optimize title tags on 89 pages
+3. Add missing ALT attributes to images
+4. Enhance content depth on pages with word count below 150
+5. Restructure heading hierarchy (H1 and H2 tags)
+
+RECOMMENDATIONS
+--------------
+- Implement automated SEO checks in content management workflow
+- Create SEO templates for product pages
+- Train content team on SEO best practices
+- Schedule monthly SEO audits to track improvements
+- Consider implementing structured data markup for better SERP visibility
+
+This audit provides a baseline for SEO improvements. Addressing these issues
+systematically will improve organic search visibility and user experience.
